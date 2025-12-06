@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+nav .top {
+  display: flex;
+  align-items: anchor-center;
+  width: 97%;
+  margin: auto;
+}
+nav .top img {
+  width: 21px;
+}
+nav .top p {
+  padding: 0;
+  margin: 0;
+  font-size: 11px;
+  font-family: system-ui;
+}
+nav .top a {
+  font-size: 10px;
+  margin-left: 3px;
+  color: #1693ff;
+}
+nav .second-layer {
+  background: #006CB5;
+  padding: 14px 0px 14px 6px;
+}
+nav .second-layer img {
+  margin-right: 12px;
+  width: 92px;
+}
+nav .second-layer a {
+  display: flex;
+  align-items: anchor-center;
+  text-decoration: none;
+  color: white;
+  font-size: 34px;
+}
+nav .third-layer {
+  background-color: #00427E;
+  display: flex;
+  align-items: anchor-center;
+  justify-content: space-between;
+  padding: 18px 8px 18px 0px;
+}
+nav .third-layer .links {
+  width: 83%;
+  display: flex;
+  justify-content: space-around;
+}
+nav .third-layer a {
+  color: white;
+  text-decoration: none;
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 21px;
+}
+nav .third-layer a:hover {
+  text-decoration: underline;
+}
+
+.hero-section {
+  background-image: url("/static/images/hpi-hero-banner.jpg.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 61%;
+  background-color: rgba(0, 13, 30, 0.82);
+  background-blend-mode: overlay;
+  position: relative;
+}
+.hero-section .wording {
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+}
+.hero-section .wording h1 {
+  margin: 0;
+  font-size: 63px;
+  font-family: sans-serif;
+}
+.hero-section .wording p {
+  font-family: sans-serif;
+  font-style: italic;
+  font-size: 19px;
+}
+
+.project-tech {
+  display: flex;
+  padding: 12px 2px 8px 20px;
+  font-family: sans-serif;
+  align-items: baseline;
+}
+.project-tech p {
+  font-family: sans-serif;
+}
+.project-tech button {
+  height: 50%;
+  margin-left: 5px;
+  padding: 4px;
+  border-radius: 10px;
+  border: none;
+  background: #006CB5;
+  color: white;
+  width: 10%;
+  font-size: 16px;
+  cursor: pointer;
+}
+.project-tech button:hover {
+  background: #18567f;
+}
+
+.my-plot-wrapper {
+  border: 2px solid black;
+}/*# sourceMappingURL=main.css.map */

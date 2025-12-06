@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block title %}
+    <title>Housing Annual Appreciation Project</title>
+{% endblock title%}
+
+
+{% block content %}
+
+<div class="hero-section">
+    <div class="wording">
+        <h1>FHFA House Price Index Visualization</h1>
+        <p>
+            In this project I am showcasing the collection of publicly available house price indexes that measure changes in single family home values 
+            based on data that extends back to the mid-1970s from all 50 states and over 400 American cities.
+        </p>
+    </div>
+
+</div>
+
+<div class="project-tech">
+    <!-- <h1>Django - <span>backend server</span></h1>
+    <h1>Pandas - <span>data processing</span></h1> -->
+    <p>Understand how this works and the tech stack used - </p>
+    <button>Click Here</button>
+</div>
+
+
+<div class="yeah">
+    {% include 'my_page.html' %}
+</div>
+
+{% endblock content %}

@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+nav {
+    .top {
+        display: flex;
+        align-items: anchor-center;
+        width: 97%;
+        margin: auto;
+
+        img {
+            width: 21px;
+        }
+
+        p {
+            padding: 0;
+            margin: 0;
+            font-size: 11px;
+            font-family: system-ui;
+        }
+
+        a {
+            font-size: 10px;
+            margin-left: 3px;
+            color: #1693ff;
+        }
+    }
+
+    .second-layer {
+        background: #006CB5;
+        padding: 14px 0px 14px 6px;
+
+        img {
+            margin-right: 12px;
+            width: 92px;
+        }
+
+        a {
+            display: flex;
+            align-items: anchor-center;
+            text-decoration: none;
+            color: white;
+            font-size: 34px;
+        }
+    }
+
+    .third-layer {
+        background-color: #00427E;
+        display: flex;
+        align-items: anchor-center;
+        justify-content: space-between;
+        padding: 18px 8px 18px 0px;
+
+
+        .links {
+            width: 83%;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            font-family: sans-serif;
+            font-weight: 700;
+            font-size: 21px;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+
+.hero-section {
+    background-image: url("/static/images/hpi-hero-banner.jpg.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 61%;
+    background-color: rgb(0 13 30 / 82%);
+    background-blend-mode: overlay;
+    position: relative;
+
+    .wording {
+        color: white;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 90%;
+
+        h1 {
+            margin: 0;
+            font-size: 63px;
+            font-family: sans-serif;
+        }
+
+        p {
+            font-family: sans-serif;
+            font-style: italic;
+            font-size: 19px;
+        }
+    }
+}
+
+
+.project-tech {
+    display: flex;
+    padding: 12px 2px 8px 20px;
+    font-family: sans-serif;
+    align-items: baseline;
+
+    p {
+        font-family: sans-serif;
+    }
+
+    button {
+        height: 50%;
+        margin-left: 5px;
+        padding: 4px;
+        border-radius: 10px;
+        border: none;
+        background: #006CB5;
+        color: white;
+        width: 10%;
+        font-size: 16px;
+        cursor: pointer;
+
+        &:hover {
+            background: #18567f;
+        }
+        
+    }
+}
+
+
+.my-plot-wrapper {
+    border: 2px solid black;
+}
