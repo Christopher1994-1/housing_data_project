@@ -6,6 +6,8 @@
     {% block title %} {% endblock title %}
     <link rel="shortcut icon" href="{% static 'images/yeahh.ico' %}" type="image/x-icon">
     <link rel="stylesheet" href="{% static 'css/main.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/all.css' %}">
+    <meta name="robots" content="noindex">
 </head>
 <body>
     {% block navbar %}
@@ -21,6 +23,8 @@
     {% block footer %}
         {% include 'footer.html' %}
     {% endblock footer %}
+
+    <script src="{% static 'js/core.js' %}"></script>
 
 </body>
 </html>
